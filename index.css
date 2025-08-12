@@ -1,0 +1,47 @@
+body{
+    
+ background-size: cover;
+  border: 3px solid black;
+  height: 55px;
+  width: 290px;
+  background-image: url(./images\ \(1\).jpg);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  width: 400px;
+ align-items: center;
+ margin-left: 550px;
+ margin-top: 150px;
+}
+
+#res{
+    height: 50px;
+    width: 395px;
+    font-size: 42px;
+    background-image: linear-gradient(rgb(2, 64, 2),rgb(125, 120, 120));
+}
+table{
+    border: 3px solid black;
+    background-image: linear-gradient(rgb(233, 6, 6),rgb(219, 219, 47));
+    justify-content: space-around;
+    font-size: 38px;
+    align-items: center;
+   
+    
+
+ 
+
+}
+ tr,td{
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 30px;
+
+}
+button{
+    background-image: linear-gradient(rgb(37, 1, 37),rgb(234, 131, 131));
+    height: 80px;
+    width: 100px;
+    font-size: x-large;
+    color:darkblue;
+
+}
